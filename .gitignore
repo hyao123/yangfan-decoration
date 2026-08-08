@@ -1,0 +1,15 @@
+# Development artifacts (not part of the deployable site)
+pages_src/
+all_names.txt
+build_standalone.py
+check_standalone.py
+extract_names.py
+validate_html.py
+ocr_all.ps1
+ocr_all.txt
+yangfan-website.html
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*.log
