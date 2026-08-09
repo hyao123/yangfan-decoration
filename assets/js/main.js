@@ -41,6 +41,15 @@
         navToggle.setAttribute('aria-expanded', 'false');
       });
     });
+    // Close menu with Escape
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && siteNav.classList.contains('open')) {
+        siteNav.classList.remove('open');
+        navToggle.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.focus();
+      }
+    });
   }
 
   // Project filter
@@ -62,18 +71,31 @@
     });
   });
 
-  // Contact form (front-end only demo handler)
+  // Contact form — opens WhatsApp with a prefilled inquiry (front-end only)
   var form = document.getElementById('contactForm');
   var note = document.getElementById('formNote');
   if (form && note) {
+    var isZh = (document.documentElement.getAttribute('lang') || '').indexOf('zh') === 0;
+    var waUrl = 'https://wa.me/8618764601666';
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       if (!form.checkValidity()) {
-        note.textContent = 'Please complete all required fields.';
+        note.textContent = isZh ? '请完整填写所有必填项。' : 'Please complete all required fields.';
         return;
       }
-      var name = document.getElementById('name').value.trim();
-      note.textContent = 'Thank you, ' + name + '! Your inquiry has been prepared. Please also reach us at +86 187 6460 1666 for an immediate reply.';
+      var name = form.querySelector('[name="name"]').value.trim();
+      var email = form.querySelector('[name="email"]').value.trim();
+      var topicSel = form.querySelector('[name="topic"]');
+      var topic = topicSel.options[topicSel.selectedIndex].text;
+      var msg = form.querySelector('[name="message"]').value.trim();
+      var text = isZh
+        ? '您好，扬帆装饰！\n姓名：' + name + '\n邮箱：' + email + '\n咨询业务：' + topic + '\n留言：' + msg
+        : 'Hello Yangfan Decoration!\nName: ' + name + '\nEmail: ' + email + '\nInterested in: ' + topic + '\nMessage: ' + msg;
+      window.open(waUrl + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+      note.textContent = isZh
+        ? 'WhatsApp 正在打开并携带您的询盘；如未弹出，请直接拨打 187 6460 1666。'
+        : "WhatsApp is opening with your inquiry. If it doesn't open, call us at +86 187 6460 1666.";
       form.reset();
     });
   }

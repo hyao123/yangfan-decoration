@@ -3,6 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0d1b2f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="潍坊扬帆装饰工程有限公司">
+<meta property="og:title" content="潍坊扬帆装饰 — 一站式视觉服务机构">
+<meta property="og:description" content="潍坊扬帆装饰工程有限公司是一站式视觉服务机构，主营亮化工程、艺术景观、广告装饰、铝艺工程、膜结构车棚、塑料包装等业务。">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
 <title>潍坊扬帆装饰工程有限公司 — 一站式视觉服务机构</title>
 <meta name="description" content="潍坊扬帆装饰工程有限公司是一站式视觉服务机构，主营亮化工程、艺术景观、广告装饰、铝艺工程、膜结构车棚、塑料包装等业务。">
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
@@ -41,7 +48,7 @@
 <!-- ===== 首屏 ===== -->
 <section class="hero" id="home">
   <div class="hero-bg">
-    <img src="assets/img/hero.webp" alt="扬帆装饰楼宇亮化工程">
+    <img src="assets/img/hero.webp" alt="扬帆装饰楼宇亮化工程" width="1024" height="1400" fetchpriority="high" decoding="async">
   </div>
   <div class="hero-overlay"></div>
   <div class="container hero-content">
@@ -80,7 +87,7 @@
         </ul>
       </div>
       <div class="about-visual">
-        <img src="assets/img/sculpture-case.webp" alt="校园雕塑工程" loading="lazy">
+        <img src="assets/img/sculpture-case.webp" alt="校园雕塑工程" loading="lazy" decoding="async" width="879" height="1200">
         <div class="about-quote">
           <p>"选择扬帆，信任扬帆——扬帆伴您一帆风顺，远航天下！"</p>
         </div>
@@ -351,13 +358,13 @@
         <div class="form-field">
           <label for="topic">咨询业务</label>
           <select id="topic" name="topic">
-            <option>亮化工程</option>
-            <option>艺术景观</option>
-            <option>广告装饰</option>
-            <option>铝艺工程</option>
-            <option>膜结构车棚</option>
-            <option>塑料包装</option>
-            <option>其它 / 综合咨询</option>
+            <option value="Lighting Engineering">亮化工程</option>
+            <option value="Artistic Landscape">艺术景观</option>
+            <option value="Advertising Decoration">广告装饰</option>
+            <option value="Aluminum Art Engineering">铝艺工程</option>
+            <option value="Membrane Structure Carports">膜结构车棚</option>
+            <option value="Plastic Packaging">塑料包装</option>
+            <option value="Other / General Inquiry">其它 / 综合咨询</option>
           </select>
         </div>
         <div class="form-field">
@@ -365,7 +372,7 @@
           <textarea id="message" name="message" rows="5" placeholder="请描述项目规模、数量及需求……" required></textarea>
         </div>
         <button type="submit" class="btn btn-primary">提交询盘</button>
-        <p class="form-note" id="formNote"></p>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
       </form>
     </div>
   </div>

@@ -3,6 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0d1b2f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Weifang Yangfan Decoration Engineering Co., Ltd.">
+<meta property="og:title" content="Weifang Yangfan Decoration — One-Stop Visual Services">
+<meta property="og:description" content="One-stop visual service provider: lighting engineering, artistic landscape, advertising decoration, aluminum art, membrane structure carports and plastic packaging.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
 <title>Weifang Yangfan Decoration Engineering Co., Ltd. — One-Stop Visual Services</title>
 <meta name="description" content="Weifang Yangfan Decoration Engineering Co., Ltd. is a one-stop visual service provider in China offering lighting engineering, artistic landscape, advertising decoration, aluminum art, membrane structure carports and plastic packaging.">
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
@@ -41,7 +48,7 @@
 <!-- ===== HERO ===== -->
 <section class="hero" id="home">
   <div class="hero-bg">
-    <img src="assets/img/hero.webp" alt="Building lighting project by Yangfan">
+    <img src="assets/img/hero.webp" alt="Building lighting project by Yangfan" width="1024" height="1400" fetchpriority="high" decoding="async">
   </div>
   <div class="hero-overlay"></div>
   <div class="container hero-content">
@@ -80,7 +87,7 @@
         </ul>
       </div>
       <div class="about-visual">
-        <img src="assets/img/sculpture-case.webp" alt="Campus sculpture project" loading="lazy">
+        <img src="assets/img/sculpture-case.webp" alt="Campus sculpture project" loading="lazy" decoding="async" width="879" height="1200">
         <div class="about-quote">
           <p>"Choose Yangfan, trust Yangfan — we sail with you to smooth waters, and beyond."</p>
         </div>
@@ -352,13 +359,13 @@
         <div class="form-field">
           <label for="topic">I'm interested in</label>
           <select id="topic" name="topic">
-            <option>Lighting Engineering</option>
-            <option>Artistic Landscape</option>
-            <option>Advertising Decoration</option>
-            <option>Aluminum Art Engineering</option>
-            <option>Membrane Structure Carports</option>
-            <option>Plastic Packaging</option>
-            <option>Other / General Inquiry</option>
+            <option value="Lighting Engineering">Lighting Engineering</option>
+            <option value="Artistic Landscape">Artistic Landscape</option>
+            <option value="Advertising Decoration">Advertising Decoration</option>
+            <option value="Aluminum Art Engineering">Aluminum Art Engineering</option>
+            <option value="Membrane Structure Carports">Membrane Structure Carports</option>
+            <option value="Plastic Packaging">Plastic Packaging</option>
+            <option value="Other / General Inquiry">Other / General Inquiry</option>
           </select>
         </div>
         <div class="form-field">
@@ -366,7 +373,7 @@
           <textarea id="message" name="message" rows="5" placeholder="Tell us about your project scope, quantity and requirements..." required></textarea>
         </div>
         <button type="submit" class="btn btn-primary">Send Inquiry</button>
-        <p class="form-note" id="formNote"></p>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
       </form>
     </div>
   </div>

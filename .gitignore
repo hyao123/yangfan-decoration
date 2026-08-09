@@ -1,5 +1,6 @@
 # Development artifacts (not part of the deployable site)
 pages_src/
+_archive_img/
 all_names.txt
 build_standalone.py
 check_standalone.py
